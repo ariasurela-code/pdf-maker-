@@ -1,0 +1,16 @@
+{
+  "name": "PDF Maker",
+  "short_name": "PDF Maker",
+  "description": "Photos aur PDF ko instantly PDF, JPG ya Word mein convert karo — sab kuch device ke andar hi, koi upload nahi.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14171C",
+  "theme_color": "#14171C",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
